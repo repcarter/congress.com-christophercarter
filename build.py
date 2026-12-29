@@ -16,6 +16,13 @@ def matte(im):
 logo=w(matte(o('logo')).crop((532,227,990,822)),229)
 L=np.asarray(logo).astype(float);t=np.clip((L[...,0]-6)/(208-6),0,1)[...,None]
 light=Image.fromarray(np.dstack([np.array([248,242,232])*(1-t)+np.array([208,30,42])*t,L[...,3:]]).astype('uint8'),'RGBA')
+def icon(n,S,pad,r):
+    im=Image.new('RGBA',(S*4,S*4),(0,0,0,0));from PIL import ImageDraw
+    ImageDraw.Draw(im).rounded_rectangle((0,0,S*4-1,S*4-1),r*4,fill=(248,242,232,255))
+    big=matte(o('logo')).crop((532,227,990,822));H=round(S*4*(1-2*pad));W=round(H*big.width/big.height)
+    big=big.resize((W,H),Image.LANCZOS);im.alpha_composite(big,((S*4-W)//2,(S*4-H)//2))
+    im=im.resize((S,S),Image.LANCZOS);(im if r else im.convert('RGB')).save(n,optimize=True)
+icon('favicon.png',96,.08,16);icon('apple-touch-icon.png',180,.15,0)
 V=dict(LOGOL=uri(light,'PNG',optimize=True),LOGO=uri(logo,'PNG',optimize=True),
  GFX=uri(o('gfx').crop((387,139,1252,919)),quality=88),
  M4A=uri(w(matte(o('medicare-for-all')).crop((66,50,1480,955)),1100)),
