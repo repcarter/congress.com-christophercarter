@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christopher Carter NY-12</title>
+<meta name="claude:search" content="Roleplay congressional office website for Christopher Carter, Representative-elect for New York's 12th District, made for a Roblox United States roleplay server. Has pages for the biography, district, issues, constituent services, newsroom, a staff application, office door notes and contact. Its forms write a message to copy. Slate blue, white and maroon with an illustrated Manhattan skyline. Not a U.S. government site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--slate:#2f3654;--mid:#59618a;--mist:#e9ebf3;--tie:#7c2529;--ink:#1c2033;--soft:#4b5170;--line:#cdd1e0;--serif:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Public Sans",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(27px,3.4vw,38px)}h3{font-size:22px;line-height:1.25}
+h1:focus{outline:none}
+p{margin:0 0 1em;max-width:66ch}p:last-child{margin-bottom:0}
+a{color:var(--tie);text-underline-offset:3px}
+:focus-visible{outline:3px solid #d08a2c;outline-offset:3px}
+.band{padding-block:clamp(40px,5vw,72px)}
+.band,.bar{padding-inline:max(5vw,16px)}
+.in{max-width:1200px;margin-inline:auto}
+.mist{background:var(--mist)}
+.slate{background:var(--slate);color:#fff}.slate a:not(.btn){color:#fff}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--tie);color:#fff;font:700 16px/1.2 "Public Sans",Arial,sans-serif;text-decoration:none;border:2px solid var(--tie);cursor:pointer}
+.btn:hover{background:#611a1e;border-color:#611a1e}
+.btn.alt{background:#fff;color:var(--slate);border-color:#fff}.btn.alt:hover{background:var(--mist)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:12px;z-index:9}
+.rp{background:var(--ink);color:#fff;font-size:14px;padding-block:8px;line-height:1.4}
+header{border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap;padding-block:16px}
+.brand{display:flex;gap:14px;align-items:center;color:var(--slate);text-decoration:none}
+.brand svg{width:50px;flex:none}
+.brand b{display:block;font:700 25px/1.1 var(--serif)}.brand span span{font-size:14px;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{color:var(--slate);font-weight:600;font-size:16px;text-decoration:none;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--tie)}
+#menu{display:none}
+.hero{position:relative;background:#aab4d6;overflow:hidden;isolation:isolate}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:590px;align-items:end;column-gap:28px}
+.hero .txt{align-self:center;background:var(--slate);color:#fff;padding:clamp(24px,3.4vw,46px);margin-block:44px}
+.hero .txt p{margin-top:16px;font-size:18px}
+.hero img{width:100%;max-width:640px;justify-self:center;margin-top:30px}
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.quick a{color:#fff;text-decoration:none;padding:24px max(1.6vw,16px);border-right:1px solid #ffffff38;font-size:15px;line-height:1.45}
+.quick a:last-child{border:0}.quick a:hover{background:#611a1e}
+.quick b{display:block;font:600 21px/1.2 var(--serif);margin-bottom:6px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.two.c{align-items:center}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px 24px;flex-wrap:wrap;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:0 40px}
+.item{border-top:2px solid var(--slate);padding:18px 0 28px}
+.item p{margin:8px 0 12px;color:var(--soft);font-size:16px}
+.news a{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.news a:hover h3{text-decoration:underline}.news time,.meta{color:var(--soft);font-size:15px}
+.news p{margin-top:6px;color:var(--soft);font-size:16px}
+.title{background:var(--mid);color:#fff}.title p{margin-top:14px;font-size:18px}
+.title a{color:#fff}
+.body h2{font-size:27px;margin:1.5em 0 .5em}.body>h2:first-child{margin-top:0}
+.body li{margin-bottom:.5em;max-width:64ch}
+dl{margin:0}dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;border-bottom:1px solid var(--line);padding:12px 0}
+dt{font-weight:700}dd{margin:0}
+figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center;font-size:clamp(13px,1.5vw,17px);line-height:1.3}
+.map div{background:var(--mid);color:#fff;padding:26px 8px;display:grid;place-content:center;font-weight:600}
+.map .park{background:#3f6b4a;grid-row:span 2;min-height:210px}.map .tall{grid-row:span 2}
+.map .riv{grid-column:1/-1;background:none;color:var(--soft);padding:4px;font-weight:400;display:flex;justify-content:space-between}
+form{display:grid;gap:18px}label{font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:16px/1.4 "Public Sans",Arial,sans-serif;padding:11px 12px;border:1px solid #737a99;border-radius:0;background:#fff;color:var(--ink);width:100%;min-height:46px}
+textarea{min-height:150px;resize:vertical}
+small{font-size:14px;font-weight:400;color:var(--soft)}form h3{margin-top:14px}.ck{display:flex;gap:12px;font-weight:400;align-items:start;min-height:44px}.ck input{width:22px;height:22px;min-height:0;flex:none;margin:2px 0 0;accent-color:var(--tie)}
+.door{position:relative;background:#5d3a2a;border:14px solid #3d251b;border-bottom:0;padding:34px 13% 0;min-height:560px;box-shadow:inset 0 0 0 5px #75503c}.plate{background:#e6e2da;color:var(--ink);text-align:center;padding:12px;font-size:15px;box-shadow:0 3px 0 #3d251b}.plate b{display:block;font:700 21px/1.2 var(--serif)}.note{background:#fff3b0;color:var(--ink);margin:44px auto 0;max-width:290px;min-height:220px;padding:26px 22px;rotate:-2deg;box-shadow:5px 7px 0 #3d251b;font:600 19px/1.4 var(--serif);overflow-wrap:anywhere}.note p{white-space:pre-wrap}.door i{position:absolute;right:16px;top:58%;width:24px;height:24px;border-radius:50%;background:#c9a45c;box-shadow:2px 3px 0 #3d251b}
+.out{border:2px solid var(--slate);padding:20px;background:#fff;margin-top:26px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 "Public Sans",Arial,sans-serif;margin:12px 0 18px}
+footer .cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer ul{list-style:none;padding:0;margin:10px 0 0}footer li a{display:inline-flex;min-height:36px;align-items:center}
+.legal{border-top:1px solid #ffffff45;margin-top:30px;padding-top:20px;font-size:15px}
+@media(max-width:1000px){header .in{padding-bottom:6px}}
+@media(max-width:760px){
+.two,footer .cols{grid-template-columns:minmax(0,1fr)}
+.quick{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:-16px}.quick a:nth-child(2){border-right:0}.quick a:nth-child(-n+2){border-bottom:1px solid #ffffff38}
+.news a{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+header .in{flex-wrap:nowrap;padding-bottom:16px;position:relative}
+.brand svg{width:40px}.brand b{font-size:20px}.brand span span{font-size:13px;display:block;line-height:1.3}
+.js #menu{display:block;min-height:44px;border:2px solid var(--slate);background:#fff;color:var(--slate);font:700 15px "Public Sans",Arial,sans-serif;padding:0 14px}
+.js nav{display:none;position:absolute;top:100%;left:-16px;right:-16px;background:#fff;z-index:5;padding:8px 16px 16px;border-bottom:3px solid var(--tie)}
+.js nav.open{display:block}
+.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}
+.hero .txt{order:2;margin:0 -5vw;padding:26px max(5vw,16px) 32px}
+.hero img{width:86%;margin-top:22px}
+}
+@media print{.rp,nav,.btns,footer .cols{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar rp"><div class="in"><b>Roleplay website.</b> Made for a Roblox United States roleplay community. Not a U.S. government website.</div></div>
+<header class="bar"><div class="in">
+<a class="brand" href="#home"><svg viewBox="0 0 50 60" aria-hidden="true"><path d="M2 2h46v31c0 13-12 20-23 25C14 53 2 46 2 33z" fill="#2f3654"/><path d="M2 38h46c-3 10-13 16-23 20C15 54 5 48 2 38z" fill="#7c2529"/><path d="M25 8l3.4 7.2 7.9 1-5.8 5.4 1.5 7.8-7-3.9-7 3.9 1.5-7.8-5.8-5.4 7.9-1z" fill="#fff"/></svg><span><b>Christopher Carter</b><span>Representative-elect, New York’s 12th District</span></span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#district">District</a><a href="#issues">Issues</a><a href="#services">Services</a><a href="#news">News</a><a href="#apply">Join the team</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+<section data-p="home">
+<div class="hero bar">@@SKY@@<div class="in">
+<div class="txt"><h1 tabindex="-1">Preparing to serve New York’s 12th</h1><p>Christopher Carter, Democrat and chair-elect of the House Foreign Affairs Committee, takes the oath of office on December 26, 2026.</p><div class="btns"><a class="btn" href="#contact">Contact the office</a><a class="btn alt" href="#about">Meet Christopher</a></div></div>
+<img src="@@GFX@@" alt="Christopher Carter in a navy suit and maroon tie, hands together" width="865" height="780">
+</div></div>
+<div class="bar" style="background:var(--tie)"><div class="in quick">
+<a href="#services-agency"><b>Agency help</b>Problems with a federal agency</a><a href="#services-tours"><b>Tours</b>Visit the Capitol</a><a href="#door"><b>Door notes</b>Post a message on his office door</a><a href="#services-meeting"><b>Meetings</b>Invite Christopher or meet staff</a></div></div>
+<div class="band"><div class="in"><div class="head"><h2>Latest news</h2><a href="#news">All news</a></div><div class="news" data-news></div></div></div>
+<div class="band mist"><div class="in two c"><figure><img src="@@PORT@@" alt="Portrait of Christopher Carter beside an American flag" width="900" height="1028"></figure><div><h2>About Christopher</h2><p style="margin-top:18px">Christopher Carter is a New York business owner, a Democrat and the Representative-elect for the heart of Manhattan.</p><p>He founded and ran the Fat People Coalition in New York City before running for Congress. He is now chair-elect of the House Foreign Affairs Committee and a leading advocate for SingerCare, a bipartisan plan for universal health care.</p><div class="btns"><a class="btn" href="#about">Read his biography</a></div></div></div></div>
+<div class="band"><div class="in"><div class="head"><h2>Priorities for the 12th</h2><a href="#issues">All issues</a></div><div class="grid" data-issues="3"></div></div></div>
+</section>
+
+<section data-p="about" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">About Christopher Carter</h1><p>Democrat, Representative-elect for New York’s 12th Congressional District and chair-elect of the House Foreign Affairs Committee</p></div></div>
+<div class="band"><div class="in two"><figure><img src="@@PORT@@" alt="Portrait of Christopher Carter beside an American flag" width="900" height="1028"><figcaption>Portrait of Christopher Carter.</figcaption></figure>
+<div class="body"><h2>Biography</h2><p>Christopher Carter started out as a business owner. He founded the famous Fat People Coalition in New York City and ran it there.</p><p>Over time he grew tired of the same old representation. He decided to offer his neighbors something different and began a campaign for Congress in his own district.</p><p>On December 19, 2026, voters elected him to represent New York’s 12th Congressional District. He will be sworn in on December 26, 2026.</p><p>Christopher is a Democrat and an avid advocate for bipartisanship. He believes the country’s biggest problems are solved when both parties work on them together. That belief is behind his support for SingerCare, the bipartisan effort to create the first nationwide universal health care program.</p><p>He is also chair-elect of the House Foreign Affairs Committee. The United Nations headquarters stands in the district he will represent.</p><h2>At a glance</h2><dl><div><dt>Office</dt><dd>U.S. House of Representatives</dd></div><div><dt>District</dt><dd>New York’s 12th</dd></div><div><dt>Party</dt><dd>Democratic</dd></div><div><dt>Status</dt><dd>Representative-elect</dd></div><div><dt>Committee</dt><dd>Foreign Affairs, chair-elect</dd></div><div><dt>Elected</dt><dd>December 19, 2026</dd></div><div><dt>Swearing-in</dt><dd>December 26, 2026</dd></div><div><dt>Before Congress</dt><dd>Founder and owner, Fat People Coalition</dd></div></dl>
+</div></div></div>
+</section>
+
+<section data-p="district" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">New York’s 12th District</h1><p>The middle of Manhattan, river to river, with Central Park at its center.</p></div></div>
+<div class="band"><div class="in two"><div class="body"><h2>One district, many neighborhoods</h2><p>The 12th brings the Upper West Side and the Upper East Side together in one district and continues south through Midtown.</p><dl><div><dt>Residents</dt><dd>About 777,000 (2020 Census apportionment)</dd></div><div><dt>Borough</dt><dd>Manhattan</dd></div><div><dt>State</dt><dd>New York</dd></div></dl></div>
+<figure><div class="map"><div class="tall">Upper West Side</div><div class="park">Central Park</div><div class="tall">Upper East Side</div><div>Hell’s Kitchen</div><div>Midtown</div><div>Turtle Bay</div><div>Chelsea (part)</div><div>Murray Hill</div><div>Gramercy</div><div class="riv"><span>Hudson River side</span><span>East River side</span></div></div><figcaption>A simplified guide to major neighborhoods. Not to scale and not a boundary map.</figcaption></figure></div></div>
+<div class="band mist"><div class="in"><h2 style="margin-bottom:26px">Landmarks in the 12th</h2><div class="grid"><div class="item"><h3>Central Park</h3><p>The park that joins the East and West Sides.</p></div><div class="item"><h3>Lincoln Center</h3><p>Home of opera, ballet and the Philharmonic.</p></div><div class="item"><h3>The Met</h3><p>The Metropolitan Museum of Art, on Fifth Avenue.</p></div><div class="item"><h3>Grand Central</h3><p>One of the city’s great rail terminals.</p></div><div class="item"><h3>Times Square</h3><p>The center of the Theater District.</p></div><div class="item"><h3>United Nations</h3><p>World headquarters, on the East River.</p></div></div></div></div>
+</section>
+
+<section data-p="issues" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Issues</h1><p>What Christopher will work on in Congress, with anyone from either party who will help.</p></div></div>
+<div class="band"><div class="in grid" data-issues="99"></div></div>
+</section>
+
+<section data-p="services" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Constituent services</h1><p>Services begin after the swearing-in on December 26, 2026. You can prepare a request now.</p></div></div>
+<div class="band"><div class="in grid" id="svc"></div></div>
+</section>
+
+<section data-p="news" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Newsroom</h1><p>Press releases and announcements from the Office of Congressman-elect Carter.</p></div></div>
+<div class="band"><div class="in news" data-news></div></div>
+<div class="band mist"><div class="in"><h2>Press inquiries</h2><p style="margin:14px 0 0">Reporters can reach the office through the contact form.</p><div class="btns"><a class="btn" href="#contact-press">Send a press inquiry</a></div></div></div>
+</section>
+
+<section data-p="contact" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Contact the office</h1><p>Write your message here, then copy it and send it to Christopher in the roleplay community.</p></div></div>
+<div class="band"><div class="in two"><div class="body"><h2>Offices</h2><dl><div><dt>Washington</dt><dd>House office building, room assignment pending</dd></div><div><dt>New York</dt><dd>Manhattan district office, opening after the swearing-in on December 26, 2026</dd></div></dl><h2>Before you write</h2><p>This is a roleplay form. Use your roleplay name, and never include your real name, address or other personal details.</p></div>
+<div><form data-to="Office of Congressman-elect Christopher Carter (NY-12)"><label for="f-name">Roleplay name<input id="f-name" name="Name" required maxlength="80" autocomplete="off"></label><label for="f-user">Roblox username<input id="f-user" name="Roblox username" required maxlength="80" autocomplete="off"></label><label for="f-topic">Topic<select id="f-topic" name="Topic"></select></label><label for="f-msg">Message<textarea id="f-msg" name="Message" required maxlength="1500"></textarea></label><div><button class="btn">Prepare message</button></div></form></div></div></div>
+</section>
+
+<section data-p="apply" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Join the team</h1><p>Christopher is hiring his first congressional staff. Every position is open.</p></div></div>
+<div class="band"><div class="in"><h2 style="margin-bottom:26px">Open positions</h2><div class="grid"><div class="item"><h3>Chief of Staff</h3><p>Runs both offices, manages staff and advises Christopher.</p></div><div class="item"><h3>Legislative Director</h3><p>Leads policy work and prepares bills and vote recommendations.</p></div><div class="item"><h3>Communications Director</h3><p>Writes press releases and speeches and answers reporters.</p></div><div class="item"><h3>Foreign Affairs Adviser</h3><p>Prepares briefings for Christopher’s committee work.</p></div><div class="item"><h3>District Director</h3><p>Leads the Manhattan office and works with local groups.</p></div><div class="item"><h3>Constituent Services Representative</h3><p>Handles requests from residents and follows up on them.</p></div><div class="item"><h3>Scheduler</h3><p>Manages the calendar, meetings and events.</p></div><div class="item"><h3>Intern</h3><p>Supports the team while learning how the office works.</p></div></div></div></div>
+<div class="band mist"><div class="in two"><div class="body"><h2>How hiring works</h2><ol><li><b>Apply.</b> Complete the form, copy it and send it to Christopher in the roleplay community.</li><li><b>Review.</b> Applications are read for experience, writing and availability.</li><li><b>Interview.</b> Strong applicants are invited to a short interview.</li><li><b>Offer.</b> New staff receive a role, a start date and an introduction to the office.</li></ol><h2>Equal opportunity</h2><p>Applicants are considered on merit. You do not need to share Christopher’s party to apply.</p><h2>Protect your privacy</h2><p>These are roleplay positions and are unpaid in real life. Answer as your character. Never include your real name, age, address, school or contact details.</p></div>
+<div><form data-to="Office of Congressman-elect Christopher Carter (NY-12), Hiring" data-head="APPLICATION FOR CONGRESSIONAL STAFF">
+<h3>Applicant</h3><label for="a-name">Roleplay name<input id="a-name" name="Name" required maxlength="80" autocomplete="off"></label><label for="a-user">Roblox username<input id="a-user" name="Roblox username" required maxlength="80" autocomplete="off"></label>
+<h3>Position</h3><label for="a-pos">Position sought<select id="a-pos" name="Position" required><option value="">Choose one</option><option>Chief of Staff</option><option>Legislative Director</option><option>Communications Director</option><option>Foreign Affairs Adviser</option><option>District Director</option><option>Constituent Services Representative</option><option>Scheduler</option><option>Intern</option></select></label><label for="a-second">Second choice (optional)<select id="a-second" name="Second choice"><option value="">None</option><option>Chief of Staff</option><option>Legislative Director</option><option>Communications Director</option><option>Foreign Affairs Adviser</option><option>District Director</option><option>Constituent Services Representative</option><option>Scheduler</option><option>Intern</option></select></label><label for="a-off">Preferred office<select id="a-off" name="Preferred office" required><option value="">Choose one</option><option>Washington</option><option>Manhattan</option><option>Either</option></select></label><label for="a-hrs">Weekly availability<select id="a-hrs" name="Weekly availability" required><option value="">Choose one</option><option>Under 3 hours</option><option>3 to 5 hours</option><option>6 to 10 hours</option><option>More than 10 hours</option></select></label><label for="a-days">Days and times you are usually online<input id="a-days" name="Usual times" required maxlength="160"></label>
+<h3>Experience</h3><label for="a-exp">Relevant roleplay experience<small>List previous positions, the group and what you did. New applicants can say so.</small><textarea id="a-exp" name="Experience" required maxlength="1200"></textarea></label><label for="a-con">Other offices or jobs you currently hold in the community<input id="a-con" name="Current positions" required maxlength="200" placeholder="Write None if you have none"></label><label for="a-ref">Reference (optional)<small>The roleplay name of someone you have worked with</small><input id="a-ref" name="Reference" maxlength="160"></label>
+<h3>Written responses</h3><label for="a-why">Why do you want to work for this office?<textarea id="a-why" name="Why this office" required maxlength="1200"></textarea></label><label for="a-case">A resident is upset that their request has gone unanswered. How do you respond?<textarea id="a-case" name="Resident scenario" required maxlength="1200"></textarea></label><label for="a-sam">Writing sample<small>In 100 to 150 words, explain SingerCare to a resident who has never heard of it.</small><textarea id="a-sam" name="Writing sample" required maxlength="1200"></textarea></label>
+<h3>Certification</h3><label class="ck" for="a-c1"><input type="checkbox" id="a-c1" name="Certified" value="My answers are true and my own work." required><span>My answers are true and my own work.</span></label><label class="ck" for="a-c2"><input type="checkbox" id="a-c2" name="Certified" value="I will keep internal office matters confidential." required><span>I will keep internal office matters confidential.</span></label><label class="ck" for="a-c3"><input type="checkbox" id="a-c3" name="Certified" value="I will disclose conflicts of interest and follow community rules." required><span>I will disclose conflicts of interest and follow community rules.</span></label>
+<div><button class="btn">Prepare application</button></div></form></div></div></div>
+</section>
+
+<section data-p="door" hidden>
+<div class="band title"><div class="in"><h1 tabindex="-1">Leave a note on the door</h1><p>Write a message to Christopher. Approved notes are posted on his office door.</p></div></div>
+<div class="band"><div class="in two"><figure><div class="door"><div class="plate"><b>Christopher Carter</b>New York</div><div class="note"><p id="n-msg"></p><p id="n-name"></p></div><i></i></div><figcaption>A preview of your note on the office door.</figcaption></figure>
+<div><form data-to="Office of Congressman-elect Christopher Carter (NY-12)" data-head="NOTE FOR THE OFFICE DOOR"><label for="d-name">Roleplay name<input id="d-name" name="Name" required maxlength="40" autocomplete="off"></label><label for="d-user">Roblox username<small>For the office only. It is not shown on the note.</small><input id="d-user" name="Roblox username" required maxlength="80" autocomplete="off"></label><label for="d-msg">Your note<small>Up to 200 characters</small><textarea id="d-msg" name="Note" required maxlength="200"></textarea></label><label class="ck" for="d-ok"><input type="checkbox" id="d-ok" name="Certified" value="My note may be posted publicly on the office door." required><span>My note may be posted publicly on the office door.</span></label><p>The office reviews every note first. Keep it respectful and leave out personal details.</p><div><button class="btn">Prepare note</button></div></form></div></div></div>
+</section>
+
+<section data-p="detail" hidden>
+<div class="band title"><div class="in"><p style="margin:0 0 14px"><a id="d-back"></a></p><h1 tabindex="-1" id="d-title"></h1><p id="d-sub"></p></div></div>
+<div class="band"><div class="in body" id="d-body"></div></div>
+</section>
+</main>
+
+<footer class="band slate"><div class="in"><div class="cols"><div><h2>Office of Congressman-elect Christopher Carter</h2><p style="margin-top:14px">New York’s 12th Congressional District</p></div><div><h3>The office</h3><ul><li><a href="#about">About</a></li><li><a href="#district">District</a></li><li><a href="#issues">Issues</a></li></ul></div><div><h3>Get in touch</h3><ul><li><a href="#services">Services</a></li><li><a href="#news">News</a></li><li><a href="#door">Door notes</a></li><li><a href="#apply">Join the team</a></li><li><a href="#contact">Contact</a></li></ul></div></div><p class="legal">This is a fictional website for a Roblox roleplay community. Christopher Carter is a roleplay character. The site is not affiliated with or endorsed by the U.S. House of Representatives or any government body.</p></div></footer>
+
+<script>
+{
+/* ===== EDIT YOUR CONTENT HERE =====
+   Issues, services and news are lists. Copy a { ... } block to add one.
+   Each "id" must be unique, lowercase, with no spaces. */
+const ISSUES=[
+{id:"health",t:"SingerCare: health care for all",s:"A bipartisan plan for the first nationwide universal health care program.",b:"Every American should be able to see a doctor without fearing the bill. SingerCare is the bipartisan effort to create the first universal health care program for the whole country. Christopher will work with both parties to write it, pay for it responsibly and pass it.",p:["Cover every American, whatever their job or income", "Lower what families pay for care and prescriptions", "Build support in both parties so the program lasts", "Give patients, doctors and hospitals a say in the design"]},
+{id:"foreign",t:"Foreign affairs",s:"Steady American leadership, backed by strong alliances.",b:"As chair-elect of the House Foreign Affairs Committee, Christopher will lead oversight of American diplomacy. He believes the country is safest when it keeps its word, stands by its allies and tries diplomacy first.",p:["Strengthen alliances and support democracies under threat", "Hold regular, bipartisan oversight hearings", "Defend Congress’s role in decisions about war", "Support humanitarian aid with clear accounting for results"]},
+{id:"bipartisan",t:"Bipartisanship",s:"Big problems need both parties at the table.",b:"Laws last longer when both parties help write them. Christopher will seek partners across the aisle before he introduces a bill, and he will give credit to anyone who helps solve the problem.",p:["Seek a Republican partner on every major bill", "Meet regularly with members of both parties", "Support open debate and fair votes on amendments"]},
+{id:"business",t:"Small business and jobs",s:"A business owner’s view of what helps people hire and grow.",b:"Christopher built the Fat People Coalition in New York City, so he knows what it takes to start something here. He will work for an economy where small employers can compete and workers share in the success.",p:["Make small business loans simpler and faster", "Raise the federal minimum wage, with help for small employers", "Protect the right to join a union", "Expand apprenticeships and job training"]},
+{id:"housing",t:"Housing costs",s:"More homes, and rents working families can manage.",b:"Too many people who keep Manhattan running can no longer afford to live here. Christopher supports building more homes and protecting the affordable ones we have.",p:["Expand tax credits that build affordable homes", "Fund overdue public housing repairs", "Increase rental assistance for families in need", "Reward cities that speed up housing approvals"]},
+{id:"transit",t:"Transit and infrastructure",s:"Trains, tunnels and streets that work every day.",b:"The 12th moves by subway, bus, rail and sidewalk. Christopher will fight for the district’s fair share of federal infrastructure funding.",p:["Seek federal funding for subway and rail upgrades", "Expand step-free access at stations", "Support safer streets for people walking"]},
+{id:"safety",t:"Public safety and gun violence",s:"Safe streets, supported responders and sensible gun laws.",b:"Everyone should feel safe on the train, at work and at home. Christopher supports practical steps that prevent violence while respecting the rights of responsible gun owners.",p:["Require background checks on all gun sales", "Fund police, fire and emergency crews, with accountability", "Invest in violence prevention and mental health care"]},
+{id:"climate",t:"Climate and energy",s:"Clean energy, lower bills and a city ready for storms.",b:"New York has seen what severe storms can do. Christopher supports a steady move to clean energy that creates good jobs and keeps bills affordable.",p:["Invest in clean power and a modern electric grid", "Fund flood protection for coastal cities", "Help building owners cut energy costs"]},
+{id:"immigration",t:"Immigration",s:"Secure borders and a fair, workable system.",b:"Immigrants helped build this city. Christopher supports a bipartisan reform that secures the border, treats people humanely and gives long-settled residents a way to earn legal status.",p:["Create an earned path to citizenship", "Protect people brought here as children", "Hire more immigration judges to cut the backlog", "Fund modern border security"]},
+{id:"rights",t:"Civil rights",s:"Equal treatment and personal freedom under the law.",b:"Christopher will defend the right of every person to vote, work and live free from discrimination, including discrimination based on body size.",p:["Protect voting rights", "Protect access to abortion in federal law", "Defend equality for LGBTQ+ Americans", "Work to ban workplace discrimination based on weight"]},
+{id:"education",t:"Education",s:"Strong public schools and more than one path to a career.",b:"A good education should not depend on a family’s income. Christopher will support public schools, and the training that leads to good jobs without a four-year degree.",p:["Increase federal support for high-need schools", "Expand Pell Grants", "Fund career and technical programs"]},
+{id:"veterans",t:"Veterans and seniors",s:"Earned benefits, delivered on time.",b:"People who served, and people who worked all their lives, should not have to fight for what they earned. This office will make their cases a priority.",p:["Help resolve delayed VA claims", "Protect Social Security and Medicare", "Support services that help seniors stay at home"]}
+];
+const SERVICES=[
+{id:"agency",t:"Help with a federal agency",s:"Get help with Social Security, the VA, the IRS, passports or immigration.",p:["Describe the problem and name the agency","Say what you have already tried","Staff will contact the agency on your behalf once the office opens"]},
+{id:"tours",t:"Capitol tours",s:"Plan a visit to the U.S. Capitol in Washington.",p:["Give your preferred date and a second choice","Tell us how many people are coming","Staff will confirm the time with you"]},
+{id:"door",u:"#door",a:"Write a note",t:"Office door notes",s:"Write a message to Christopher to be posted on his office door."},
+{id:"meeting",t:"Meetings and events",s:"Meet with staff or invite Christopher to an event.",p:["Give the date, time and place","Tell us who will attend and what you want to discuss","Staff will reply with availability"]},
+{id:"staff",u:"#apply",a:"Apply now",t:"Staff and internships",s:"Apply to join Christopher’s first congressional team."},
+{id:"academy",t:"Academy nominations",s:"Seek a nomination to a U.S. service academy.",p:["Name the academy you want to attend","Explain why you want to serve","Staff will arrange an interview"]},
+{id:"honors",t:"Commendations",s:"Recognize a resident, a milestone or a local group.",p:["Name the person or group","Explain what they achieved","Give the date you need it by"]},
+{id:"singercare",u:"#issues-health",a:"Read the plan",t:"SingerCare information",s:"Learn about the bipartisan plan for universal health care."},
+{id:"foreignhelp",t:"Help for Americans abroad",s:"Ask for help when a U.S. citizen is in trouble overseas.",p:["Say which country they are in","Describe what happened","Tell us whether they have contacted a U.S. embassy"]}
+];
+const NEWS=[
+{id:"singercare",d:"December 2026",t:"Carter backs bipartisan SingerCare plan",s:"The program would be the first universal health care program for the whole country.",b:["NEW YORK. Congressman-elect Christopher Carter (D-NY) will make SingerCare, a bipartisan plan for universal health care, a leading priority in the new Congress.", "“No party has a monopoly on people getting sick,” Carter said. “If we want health care for everyone, we should build it with everyone.”", "Carter will work with members of both parties on the program’s details."]},
+{id:"foreign-affairs",d:"December 2026",t:"Carter to chair House Foreign Affairs Committee",s:"The Congressman-elect will lead the House’s work on American diplomacy.",b:["NEW YORK. Congressman-elect Christopher Carter (D-NY) is chair-elect of the House Foreign Affairs Committee.", "“The world comes to our district every day at the United Nations,” Carter said. “I will lead this committee with members of both parties, because our allies need to know America’s word is good.”"]},
+{id:"hiring",d:"December 2026",t:"Congressman-elect Carter seeks first staff",s:"Every position is open in Washington and Manhattan.",b:["NEW YORK. Congressman-elect Christopher Carter (D-NY) is accepting applications for his first congressional staff.", "Open positions range from chief of staff to intern. Applicants of any party are welcome.", "<a href=\"#apply\">View positions and apply</a>"]},
+{id:"elected",d:"December 19, 2026",t:"Christopher Carter elected in New York’s 12th District",s:"The business owner will be sworn in on December 26, 2026.",b:["NEW YORK. Voters today elected Christopher Carter, a Democrat, to represent New York’s 12th Congressional District in the U.S. House of Representatives.", "Carter founded and ran the Fat People Coalition in New York City before entering politics.", "“I ran because I was tired of the same old representation,” Carter said. “However you voted, I will work for you.”", "He will be sworn in on December 26, 2026."]}
+];
+/* ===== END OF CONTENT ===== */
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.documentElement.classList.add("js");
+const list=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+$$("[data-issues]").forEach(e=>e.innerHTML=ISSUES.slice(0,+e.dataset.issues).map(i=>`<div class="item"><h3>${i.t}</h3><p>${i.s}</p><a href="#issues-${i.id}" aria-label="Read more: ${i.t}">Read more</a></div>`).join(""));
+$$("[data-news]").forEach(e=>e.innerHTML=NEWS.map(n=>`<a href="#news-${n.id}"><time>${n.d}</time><div><h3>${n.t}</h3><p>${n.s}</p></div></a>`).join(""));
+$("#svc").innerHTML=SERVICES.map(i=>`<div class="item"><h3>${i.t}</h3><p>${i.s}</p><a href="${i.u||"#services-"+i.id}" aria-label="${i.a||"How to request"}: ${i.t}">${i.a||"How to request"}</a></div>`).join("");
+$("#f-topic").innerHTML=[["general","General message"],["press","Press inquiry"],...ISSUES.map(i=>[i.id,"Issue: "+i.t]),...SERVICES.filter(i=>!i.u).map(i=>[i.id,i.t])].map(([v,t])=>`<option value="${v}">${t}</option>`).join("");
+
+const DET={
+issues:[ISSUES,"All issues",i=>`<p>${i.b}</p><h2>Priorities</h2>${list(i.p)}<div class="btns"><a class="btn" href="#contact-${i.id}">Share your view</a></div>`],
+services:[SERVICES,"All services",i=>`<h2>What to include</h2>${list(i.p)}<div class="btns"><a class="btn" href="#contact-${i.id}">Start a request</a></div>`],
+news:[NEWS,"All news",i=>`<p class="meta">${i.d}. For immediate release.</p>${i.b.map(x=>`<p>${x}</p>`).join("")}`]};
+let first=true;
+const go=()=>{
+  if(location.hash==="#main")return;
+  let [,p,id]=location.hash.match(/^#([a-z]*)-?(.*)$/)||[];p=p||"home";
+  if(!$(`[data-p="${CSS.escape(p)}"]`)||p==="detail")p="home";
+  const it=DET[p]&&id&&DET[p][0].find(x=>x.id===id&&!x.u),show=it?"detail":p;
+  if(it){$("#d-title").textContent=it.t;$("#d-sub").textContent=it.s;const b=$("#d-back");b.textContent=DET[p][1];b.href="#"+p;$("#d-body").innerHTML=DET[p][2](it)}
+  if(p==="contact"&&id&&[...$("#f-topic").options].some(o=>o.value===id))$("#f-topic").value=id;
+  $$("[data-p]").forEach(s=>s.hidden=s.dataset.p!==show);
+  $$("nav a").forEach(a=>a.getAttribute("href")==="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  $("#nav").classList.remove("open");$("#menu").setAttribute("aria-expanded","false");
+  const h=$(`[data-p="${show}"] h1`);
+  document.title=p==="home"?"Christopher Carter NY-12":h.textContent+" | Christopher Carter NY-12";
+  if(!first){scrollTo(0,0);h.focus({preventScroll:true})}first=false;
+};
+addEventListener("hashchange",go);go();
+$(".skip").onclick=e=>{e.preventDefault();$("#main").focus()};
+$("#menu").onclick=e=>e.target.setAttribute("aria-expanded",$("#nav").classList.toggle("open"));
+$$("form").forEach(f=>{
+  const o=document.createElement("div");o.className="out";o.tabIndex=-1;o.hidden=true;
+  o.innerHTML='<h3>Ready to copy</h3><p>This has not been sent. Copy it and send it to Christopher in the roleplay community.</p><pre></pre><button class="btn" type="button">Copy</button> <span role="status"></span>';
+  f.after(o);const pre=o.querySelector("pre"),said=o.querySelector("span");
+  f.oninput=()=>o.hidden=true;
+  f.onsubmit=e=>{e.preventDefault();
+    const L=[...f.elements].filter(x=>x.name&&(x.type==="checkbox"?x.checked:x.value.trim()));
+    pre.textContent=(f.dataset.head?f.dataset.head+"\n":"")+"To: "+f.dataset.to+"\n"+L.map(x=>x.tagName==="TEXTAREA"?`\n${x.name}:\n${x.value.trim()}\n`:`${x.name}: ${x.tagName==="SELECT"?x.selectedOptions[0].text:x.value.trim()}`).join("\n");
+    said.textContent="";o.hidden=false;o.focus()};
+  o.querySelector("button").onclick=async()=>{let ok=false;
+    try{await navigator.clipboard.writeText(pre.textContent);ok=true}
+    catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand("copy")}catch{}}
+    said.textContent=ok?"Copied":"Text selected. Copy it from your device menu."};
+});
+const note=()=>{$("#n-msg").textContent=$("#d-msg").value||"Your note will appear here.";$("#n-name").textContent=$("#d-name").value?"From "+$("#d-name").value:""};
+$("#d-msg").addEventListener("input",note);$("#d-name").addEventListener("input",note);note();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

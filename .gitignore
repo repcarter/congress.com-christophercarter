@@ -1,0 +1,5 @@
+index.html
+tests/out/
+node_modules/
+__pycache__/
+.env*
