@@ -64,9 +64,16 @@ ap=ap.replace(x,'Apart from the usernames the form asks for, never include your 
 do=sec('door').replace('<div class="plate">','<div class="plate"><img src="@@LOGO@@" alt="" width="458" height="595">')
 do=disc(do,'d','For the office only. It is not shown on the note. '+NONE)
 c=disc(sec('contact'),'f','So the office can reply. '+NONE);V['CFORM']=re.search(r'<form.*?</form>',c,re.S)[0]
-js=old[old.index('$$("form").forEach'):];js=js[:js.index('}\n</script>')]
+js=open('forms.js').read()
 V['FORMJS']=js;V['HOT']=old[old.index('<script type="module">const h=self'):old.rindex('</body>')]
 h=open('page.html').read().replace('@@APPLY@@',ap).replace('@@DOOR@@',do)
+h=h.replace('@@CFORM@@',V['CFORM'])
+VIA='<p style="font-size:16px">This goes to Christopher’s office through Formspree, an outside form service.</p>'
+B='<div><button class="btn">'
+for _a,_b in (('Complete the form, copy it and send it to Christopher in the roleplay community.','Complete the form and press Send application.'),
+    (B+'Prepare application',VIA+B+'Send application'),(B+'Prepare note',VIA+B+'Send note'),(B+'Prepare message',VIA+B+'Send message')):
+    assert h.count(_a)==1,_a
+    h=h.replace(_a,_b)
 for k,v in V.items():h=h.replace(f'@@{k}@@',v)
 assert '@@' not in h, re.findall('@@.{20}',h)
 open('index.html','w').write(h);print(len(h),{k:len(v) for k,v in V.items()})
