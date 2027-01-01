@@ -112,6 +112,12 @@ header .in{flex-wrap:nowrap}.js #menu{display:block}.js nav{display:none;positio
 .arch>img{height:300px}.arch .in{position:static;padding:0}.arch .box{border-radius:0;max-width:none;width:100%;padding:34px 18px}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero .g{order:-1}.hero .g img{width:88%;margin-top:26px}.hero .t{padding:34px 18px 44px 24px}.hero h1{margin-left:-8px}.hero p{font-size:19px}.cards,.gal{grid-template-columns:minmax(0,1fr)}.cov{grid-template-columns:minmax(0,1fr)}}
 [data-issues="0,99"]>:first-child{grid-column:1/-1}
+header{view-transition-name:site-header;position:relative;z-index:10}.rp{view-transition-name:site-notice}
+::view-transition{background:var(--cream)}
+::view-transition-old(root){animation:page-out .16s ease-in both}
+::view-transition-new(root){animation:page-in .32s ease-out .1s both}
+@keyframes page-out{to{opacity:0}}
+@keyframes page-in{from{opacity:0}}
 </style>
 </head>
 <body>
@@ -229,7 +235,13 @@ const go=()=>{
   document.title=p==="home"?"Congressman Christopher Carter":h.textContent+" | Congressman Christopher Carter";
   if(!first){scrollTo(0,0);h.focus({preventScroll:true})}first=false;
 };
-addEventListener("hashchange",go);go();
+const turn=()=>{
+  if(location.hash==="#main")return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return go();
+  if(document.startViewTransition){document.startViewTransition(go).ready.catch(()=>{});return}
+  go();const s=$("[data-p]:not([hidden])");if(s.animate)s.animate([{opacity:0},{opacity:1}],{duration:320,easing:"ease-out"});
+};
+addEventListener("hashchange",turn);go();
 $(".skip").onclick=e=>{e.preventDefault();$("#main").focus()};
 $("#menu").onclick=e=>e.target.setAttribute("aria-expanded",$("#nav").classList.toggle("open"));
 @@FORMJS@@
