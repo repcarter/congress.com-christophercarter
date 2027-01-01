@@ -114,8 +114,8 @@ header .in{flex-wrap:nowrap}.js #menu{display:block}.js nav{display:none;positio
 [data-issues="0,99"]>:first-child{grid-column:1/-1}
 header{view-transition-name:site-header;position:relative;z-index:10}.rp{view-transition-name:site-notice}
 ::view-transition{background:var(--cream)}
-::view-transition-old(root){animation:page-out .16s ease-in both}
-::view-transition-new(root){animation:page-in .32s ease-out .1s both}
+::view-transition-old(root){animation:page-out .25s ease-in both}
+::view-transition-new(root){animation:page-in .5s ease-out .15s both}
 @keyframes page-out{to{opacity:0}}
 @keyframes page-in{from{opacity:0}}
 </style>
@@ -239,7 +239,7 @@ const turn=()=>{
   if(location.hash==="#main")return;
   if(matchMedia("(prefers-reduced-motion: reduce)").matches)return go();
   if(document.startViewTransition){document.startViewTransition(go).ready.catch(()=>{});return}
-  go();const s=$("[data-p]:not([hidden])");if(s.animate)s.animate([{opacity:0},{opacity:1}],{duration:320,easing:"ease-out"});
+  go();const s=$("[data-p]:not([hidden])");if(s.animate)s.animate([{opacity:0},{opacity:1}],{duration:500,easing:"ease-out"});
 };
 addEventListener("hashchange",turn);go();
 $(".skip").onclick=e=>{e.preventDefault();$("#main").focus()};
